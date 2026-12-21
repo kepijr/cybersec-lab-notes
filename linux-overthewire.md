@@ -21,6 +21,8 @@ file - Displays contents of a file, e.g. "file email.py"
 du - Analyze and report on disk usage within directories and files, e.g. "du /home/mandeep/test"
 find - Search for files in a directory
 exit - Disconnects you from SSH
+grep - Print lines that match patterns, e.g. grep "millionth" data.txt
+        Shows text next to the word "millionth"
 
 1. View file content of readme --- cat readme
 2. Get password from file
@@ -44,5 +46,13 @@ Bandit Level 4 → Level 5
 4. cat ./-file07
 
 Bandit Level 5 → Level 6
-1. Execute command cd "./inhere"
-2. Execute command ls -la
+1. cd ./inhere
+2. ls -la
+3. find -type f -readable -size 1033c
+        -type f = regular file, -readable = human-readable, -size 1033c = "c" meaning size in bytes
+
+Bandit Level 6 → Level 7
+1. find / -user bandit7 -group bandit6 -size 33c 2>/dev/null
+        / = meaning root folder, -user = owned by user, -group = owned by group, -size 33c = "c" meaning size in bytes, 2>/dev/null = hide ALL errors, including "Permission denied"
+
+Bandit Level 7 → Level 8
