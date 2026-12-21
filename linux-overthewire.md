@@ -22,37 +22,25 @@ du - Analyze and report on disk usage within directories and files, e.g. "du /ho
 find - Search for files in a directory
 exit - Disconnects you from SSH
 
-1. Connect to SSH --- ssh -p 2220 bandit0@bandit.labs.overthewire.org and enter password
-2. List the directory --- ls
-3. View file content of readme --- cat readme
-4. Get password from file
+1. View file content of readme --- cat readme
+2. Get password from file
 
 Bandit Level 1 → Level 2
-1. Connect to SSH --- ssh -p 2220 bandit1@bandit.labs.overthewire.org and enter password
-2. List the directory --- ls
-3. View file content of readme --- cat ./-
-4. Get password from file
+1. View file content of readme --- cat ./-
+2. Get password from file
 
 Bandit Level 2 → Level 3
-1. Connect to SSH --- ssh -p 2220 bandit2@bandit.labs.overthewire.org and enter password
-2. List the directory --- ls
-3. View file content of readme --- cat "./--spaces in this filename--"
-4. Get password from file
+1. View file content of readme --- cat "./--spaces in this filename--"
+2. Get password from file
 
 Bandit Level 3 → Level 4
-1. Connect to SSH --- ssh -p 2220 bandit3@bandit.labs.overthewire.org and enter password
-2. List the directory --- ls
-3. Execute command cd "./inhere"
-4. Execute command ls -a (-a means show all files inside the folder"
+1. Execute command cd "./inhere"
+2. Execute command ls -a (-a means show all files inside the folder"
 
 Bandit Level 4 → Level 5
-1. Connect to SSH --- ssh -p 2220 bandit4@bandit.labs.overthewire.org and enter password
-2. List the directory --- ls
-3. Execute command cd "./inhere"
-4. Try cat each file with command "cat -- -f "-file0X"" until it works?? idk, this is how I found out :D
+1. Execute command cd "./inhere"
+2. Try cat each file with command "cat -- -f "-file0X"" until it works?? idk, this is how I found out :D
 
 Bandit Level 5 → Level 6
-1. Connect to SSH --- ssh -p 2220 bandit5@bandit.labs.overthewire.org and enter password
-2. List the directory --- ls
-3. Execute command cd "./inhere"
-4. Execute command ls -la
+1. Execute command cd "./inhere"
+2. Execute command ls -la
