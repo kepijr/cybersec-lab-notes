@@ -22,6 +22,7 @@ grep - Print lines that match patterns
 ssh - OpenSSH remote login client
 base64 - encode/decode data and print to standard output
         base64 [OPTION]... [FILE]
+tr - Translate or delete characters
 
 Bandit Level 0
 
@@ -76,3 +77,15 @@ Bandit Level 10 → Level 11
 1. base64 -d data.txt
 
 Bandit Level 11 → Level 12
+1. cat data.txt | tr "A-Za-z" "N-ZA-Mn-za-m"
+        "A-Za-z" - The original character set
+        'N-ZA-Mn-za-m' - The rotated character set "ROT13 mapping"
+   
+Bandit Level 12 → Level 13
+1. https://mayadevbe.me/posts/overthewire/bandit/level13/
+
+Bandit Level 13 → Level 14
+1. cat sshkey.private - copy
+
+Bandit Level 14 → Level 15
+1. 
