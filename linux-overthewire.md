@@ -39,7 +39,9 @@ Bandit Level 3 → Level 4
 
 Bandit Level 4 → Level 5
 1. Execute command cd "./inhere"
-2. Try cat each file with command "cat -- -f "-file0X"" until it works?? idk, this is how I found out :D
+2. cd inhere
+3. file ./* # find the one labeled "ASCII text", then read it:
+4. cat ./-file07
 
 Bandit Level 5 → Level 6
 1. Execute command cd "./inhere"
